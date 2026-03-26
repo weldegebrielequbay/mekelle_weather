@@ -1,0 +1,11 @@
+weather_code,condition_description
+3,Overcast
+51,Light drizzle
+2,Partly cloudy
+61,Slight rain
+1,Mainly clear
+0,Clear sky
+53,Moderate drizzle
+63,Moderate rain
+55,Dense drizzle
+65,Heavy rain
